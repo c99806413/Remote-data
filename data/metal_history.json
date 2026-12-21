@@ -19581,6 +19581,143 @@
           "volume": 179926
         }
       }
+    },
+    {
+      "date": "2026-12-21",
+      "rates": {
+        "CU": {
+          "name": "沪铜",
+          "price": 92219.825,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 92219.825,
+          "high": 94670.0,
+          "low": 88520.0,
+          "prev_close": 92219.825,
+          "volume": 249523
+        },
+        "AL": {
+          "name": "沪铝",
+          "price": 19162.066,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 19162.066,
+          "high": 19590.0,
+          "low": 18375.0,
+          "prev_close": 19162.066,
+          "volume": 492247
+        },
+        "ZN": {
+          "name": "沪锌",
+          "price": 23828.362,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 23828.362,
+          "high": 23995.0,
+          "low": 23525.0,
+          "prev_close": 23828.362,
+          "volume": 212986
+        },
+        "PB": {
+          "name": "沪铅",
+          "price": 15488.425,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 15488.425,
+          "high": 15730.0,
+          "low": 15230.0,
+          "prev_close": 15488.425,
+          "volume": 143041
+        },
+        "NI": {
+          "name": "沪镍",
+          "price": 115132.401,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 115132.401,
+          "high": 117150.0,
+          "low": 114250.0,
+          "prev_close": 115132.401,
+          "volume": 274409
+        },
+        "SN": {
+          "name": "沪锡",
+          "price": 321316.516,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 321316.516,
+          "high": 329310.0,
+          "low": 305150.0,
+          "prev_close": 321316.516,
+          "volume": 375616
+        },
+        "AO": {
+          "name": "氧化铝",
+          "price": 2665.181,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 2665.181,
+          "high": 2800.0,
+          "low": 2630.0,
+          "prev_close": 2665.181,
+          "volume": 252358
+        },
+        "RB": {
+          "name": "螺纹钢",
+          "price": 2954.133,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 2954.133,
+          "high": 3040.0,
+          "low": 2905.0,
+          "prev_close": 2954.133,
+          "volume": 1035682
+        },
+        "WR": {
+          "name": "线材",
+          "price": 3277.909,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 3277.909,
+          "high": 3294.0,
+          "low": 3271.0,
+          "prev_close": 3277.909,
+          "volume": 11
+        },
+        "HC": {
+          "name": "热轧卷板",
+          "price": 3111.745,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 3111.745,
+          "high": 3152.0,
+          "low": 3091.0,
+          "prev_close": 3111.745,
+          "volume": 658562
+        },
+        "SS": {
+          "name": "304#不锈钢",
+          "price": 13766.627,
+          "unit": "元/吨",
+          "change": 0.0,
+          "change_pct": "0.00",
+          "open": 13766.627,
+          "high": 13930.0,
+          "low": 13655.0,
+          "prev_close": 13766.627,
+          "volume": 191541
+        }
+      }
     }
   ]
 }
